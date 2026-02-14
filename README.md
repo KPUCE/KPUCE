@@ -22,6 +22,8 @@
      
 ### 5. Job-Hunting-Guides-for-CE-Students (https://github.com/KPUCE/Job-Hunting-Guides-for-CE-Students))
    * 컴퓨터공학을 전공하는 학생들을 위한 자기소개서 작성법 및 취업 가이드
+   * ICT/SW 분야 주요 공모전 소개
+   * 학부생이 논문 제출 가능한 학술대회 및 논문지 소개
 
 ### 6. C-Develop (https://github.com/KPUCE/C-Develop)
    * 범용시스템의 응용 프로그래머가 아닌 시스템 프로그래머가 되기 위한 개발자를 위한 학습 로드맵
