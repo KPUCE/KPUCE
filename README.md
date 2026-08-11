@@ -18,7 +18,7 @@
 
 ### 4. AI를 활용한 소프트웨어 개발방법론 (https://github.com/KPUCE/InnerMap)
    * 3학년 2학기 컴퓨터응용설계 교과 작업공간
-   * 생성형 AI를 활용한 소프트웨어 개발 방법 실무
+   * 생성형 AI를 활용한 소프트웨어 개발 방법 실무: InnerMap — 시각장애인을 위한 공간 학습 도우미
      
 ### 5. AI를 활용한 소프트웨어 개발방법 (https://github.com/KPUCE/AI-Powered-Software-Development))
    * 생성형 AI를 활용한 소프트웨어 개발방법 소개(이전 버전)
