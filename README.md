@@ -16,19 +16,18 @@
 ### 3. Core-Knowledge-for-CE-Students (https://github.com/KPUCE/Core-Knowledge-for-CE-Students)
    * 컴퓨터공학을 전공하는 학생이 필수적으로 알아야 하는 핵심 지식 정리
 
-### 4. AI를 활용한 소프트웨어 개발방법론 (https://github.com/KPUCE/AI-Powered-Software-Development))
-   * 생성형 AI를 활용한 소프트웨어 개발방법 소개)
-
+### 4. AI를 활용한 소프트웨어 개발방법론 (https://github.com/KPUCE/InnerMap)
+   * 3학년 2학기 컴퓨터응용설계 교과 작업공간
+   * 생성형 AI를 활용한 소프트웨어 개발 방법 실무
      
-### 4. AI를 활용한 소프트웨어 개발방법 (https://github.com/KPUCE/AI-Powered-Software-Development))
-   * 생성형 AI를 활용한 소프트웨어 개발방법 소개
+### 5. AI를 활용한 소프트웨어 개발방법 (https://github.com/KPUCE/AI-Powered-Software-Development))
+   * 생성형 AI를 활용한 소프트웨어 개발방법 소개(이전 버전)
    * 캡스톤디자인에 생성형 AI(GPT, Gemini, Claude, Grok)를 활용하여 서비스를 개발하는 방법 소개
-
      
-### 5. Job-Hunting-Guides-for-CE-Students (https://github.com/KPUCE/Job-Hunting-Guides-for-CE-Students))
+### 6. Job-Hunting-Guides-for-CE-Students (https://github.com/KPUCE/Job-Hunting-Guides-for-CE-Students))
    * 컴퓨터공학을 전공하는 학생들을 위한 자기소개서 작성법 및 취업 가이드
    * ICT/SW 분야 주요 공모전 소개
    * 학부생이 논문 제출 가능한 학술대회 및 논문지 소개
 
-### 6. C-Develop (https://github.com/KPUCE/C-Develop)
+### 7. C-Develop (https://github.com/KPUCE/C-Develop)
    * 범용시스템의 응용 프로그래머가 아닌 시스템 프로그래머가 되기 위한 개발자를 위한 학습 로드맵
