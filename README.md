@@ -31,3 +31,5 @@
 
 ### 7. C-Develop (https://github.com/KPUCE/C-Develop)
    * 범용시스템의 응용 프로그래머가 아닌 시스템 프로그래머가 되기 위한 개발자를 위한 학습 로드맵
+
+### 생성형 AI시대: 소프트웨어 개발자로 성장하기 (https://github.com/KPUCE/AI-Powered-Software-Development/blob/main/%EC%83%9D%EC%84%B1%ED%98%95AI%EC%8B%9C%EB%8C%80_%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A1%9C_%EC%84%B1%EC%9E%A5%ED%95%98%EA%B8%B0.pdf)
